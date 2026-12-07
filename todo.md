@@ -4,10 +4,11 @@ The first version of `lnks` was created in 2015. Last checked and this command n
 
 This todo file tracks progress on `src/main.sh`. These changes will constitute `version 2.3.0` of this script (current version is `2.2.0`).
 
-Proposed changes for v3 are also included below, however review is needed before anything is implemented. 
-
 ### Future Version 2 Updates
 
+- [ ] Remove all references to the configuration file
+- [ ] Add configuration options to the top of the `lnks` script
+  - options include: default browser (Chrome), default command flags (--print), use chrome-cli (TBD, false by default).  
 - [ ] Add option (processing): `--open-in <safari | chrome>` open chrome links in safari and vice versa.
 - [ ] Add option (runtime): `--no-title` don't retreive the page title via `curl`.
 - [ ] Add option (runtime): `--exclude <pattern>`
@@ -15,7 +16,7 @@ Proposed changes for v3 are also included below, however review is needed before
 - [ ] Discard all non-url content when using options `--stdin`.
   - Match and output urls only, discard any other sort of formatting.
 
-## Version 3 (Non-shell based)
+## Ideas for Version 3 (Possibly Non-shell based)
 
 > Updating for version 2 made me realize why bash is not usable for larger scripts (and I actually love bash). Version 3 of this script will use a different programming language to accommodate more complex features and generally make development a bit easier. Completion date: TBD.
 
